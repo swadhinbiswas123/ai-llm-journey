@@ -56,8 +56,6 @@ With a backend/JS background, Python syntax and OOP come quickly. The real goal 
 
 **Python Core**
 
-**Practice:** [Week 1 test-driven exercises](https://github.com/swadhinbiswas123/ai-llm-journey/tree/master/exercises/week1) · [Exercism Python (topic-wise, with tests + free mentoring)](https://exercism.org/tracks/python) · [CS50P problem sets](https://cs50.harvard.edu/python/) · [Codewars (8–6 kyu)](https://www.codewars.com/) · [Practice Python](https://www.practicepython.org/) · [futurecoder (if brand new)](https://futurecoder.io/) · [HackerRank Python](https://www.hackerrank.com/domains/python) · [Advent of Code](https://adventofcode.com/)
-
 | Topic | Free resources |
 |---|---|
 | Variables, data types, strings | [Python Tutorial: Introduction](https://docs.python.org/3/tutorial/introduction.html) |
@@ -72,9 +70,9 @@ With a backend/JS background, Python syntax and OOP come quickly. The real goal 
 | async/await (essential for LLM API calls & concurrent requests) | [Real Python: Async IO](https://realpython.com/async-io-python/) · [asyncio docs](https://docs.python.org/3/library/asyncio.html) |
 | HTTP requests and APIs | [HTTPX docs (sync + async)](https://www.python-httpx.org/) · [Requests Quickstart](https://requests.readthedocs.io/en/latest/user/quickstart/) |
 
-**Modern Python Workflow**
+**Practice:** [Week 1 test-driven exercises](https://github.com/swadhinbiswas123/ai-llm-journey/tree/master/exercises/week1) · [Exercism Python (topic-wise, with tests + free mentoring)](https://exercism.org/tracks/python) · [CS50P problem sets](https://cs50.harvard.edu/python/) · [Codewars (8–6 kyu)](https://www.codewars.com/) · [Practice Python](https://www.practicepython.org/) · [futurecoder (if brand new)](https://futurecoder.io/) · [HackerRank Python](https://www.hackerrank.com/domains/python) · [Advent of Code](https://adventofcode.com/)
 
-**Practice:** No drill site — practice by building: a small notes/TODO API with Pydantic models, `.env` settings and [FastAPI tests](https://fastapi.tiangolo.com/tutorial/testing/); then containerize it with Docker.
+**Modern Python Workflow**
 
 | Topic | Free resources |
 |---|---|
@@ -88,9 +86,9 @@ With a backend/JS background, Python syntax and OOP come quickly. The real goal 
 | Basic tests (pytest) | [pytest: Get Started](https://docs.pytest.org/en/stable/getting-started.html) |
 | Shell, Git, tooling overall | [MIT Missing Semester](https://missing.csail.mit.edu/) |
 
-**Data & SQL Fundamentals**
+**Practice:** No drill site — practice by building: a small notes/TODO API with Pydantic models, `.env` settings and [FastAPI tests](https://fastapi.tiangolo.com/tutorial/testing/); then containerize it with Docker.
 
-**Practice:** [SQLBolt exercises](https://sqlbolt.com/) · [PG Exercises (PostgreSQL)](https://pgexercises.com/) · [HackerRank SQL](https://www.hackerrank.com/domains/sql) · [Kaggle Pandas](https://www.kaggle.com/learn/pandas) & [Kaggle SQL](https://www.kaggle.com/learn/intro-to-sql) (exercise after every lesson) · [100 NumPy exercises](https://github.com/rougier/numpy-100) · [Pandas exercises](https://github.com/guipsamora/pandas_exercises)
+**Data & SQL Fundamentals**
 
 | Topic | Free resources |
 |---|---|
@@ -106,6 +104,8 @@ With a backend/JS background, Python syntax and OOP come quickly. The real goal 
 | Basic visualization | [Matplotlib Quick Start](https://matplotlib.org/stable/users/explain/quick_start.html) · [Kaggle: Data Visualization](https://www.kaggle.com/learn/data-visualization) |
 | Avoiding data leakage | [Kaggle: Data Leakage](https://www.kaggle.com/code/alexisbcook/data-leakage) |
 
+**Practice:** [SQLBolt exercises](https://sqlbolt.com/) · [PG Exercises (PostgreSQL)](https://pgexercises.com/) · [HackerRank SQL](https://www.hackerrank.com/domains/sql) · [Kaggle Pandas](https://www.kaggle.com/learn/pandas) & [Kaggle SQL](https://www.kaggle.com/learn/intro-to-sql) (exercise after every lesson) · [100 NumPy exercises](https://github.com/rougier/numpy-100) · [Pandas exercises](https://github.com/guipsamora/pandas_exercises)
+
 **Milestone & Mini-Project:** A clean FastAPI service + data cleaning/summary script (read, clean, summarize and save a JSON/CSV business dataset). `src/` structure, Pydantic models, set up with `uv` — no messy notebook-only habits.
 
 ---
@@ -118,8 +118,6 @@ This is where real AI engineering skills come fastest — enough to start workin
 
 **LLM Concepts Primer (just enough to use APIs well)**
 
-**Practice:** Build a CLI that counts tokens in a prompt and estimates its cost for 2–3 models; try the same prompt at different temperatures and compare.
-
 | Topic | Free resources |
 |---|---|
 | What an LLM is and how it works (overview) | [Karpathy: Intro to LLMs (video)](https://www.youtube.com/watch?v=zjkBMFhNj_g) |
@@ -130,9 +128,9 @@ This is where real AI engineering skills come fastest — enough to start workin
 | Why hallucinations happen & how to reduce them | [Claude Docs: Reduce hallucinations](https://docs.claude.com/en/docs/test-and-evaluate/strengthen-guardrails/reduce-hallucinations) |
 | Hosted vs open-weight; size vs cost/latency | [Artificial Analysis (model comparison)](https://artificialanalysis.ai/) · [HF Models](https://huggingface.co/models) |
 
-**LLM APIs, Structured Outputs & Tools**
+**Practice:** Build a CLI that counts tokens in a prompt and estimates its cost for 2–3 models; try the same prompt at different temperatures and compare.
 
-**Practice:** [Anthropic Prompt Engineering Interactive Tutorial (exercises in every chapter)](https://github.com/anthropics/prompt-eng-interactive-tutorial) · [Claude Cookbooks (run, then modify the notebooks)](https://github.com/anthropics/claude-cookbooks) · Build: a structured-output extractor (text → validated Pydantic model) with retries and a fallback model.
+**LLM APIs, Structured Outputs & Tools**
 
 | Topic | Free resources |
 |---|---|
@@ -145,9 +143,9 @@ This is where real AI engineering skills come fastest — enough to start workin
 | Retries, timeouts, rate limits, fallbacks | [Claude Docs: Rate limits](https://docs.claude.com/en/api/rate-limits) · [Tenacity (retry library)](https://tenacity.readthedocs.io/) · [LiteLLM: Fallbacks/Routing](https://docs.litellm.ai/) |
 | MCP (Model Context Protocol) | [MCP: Introduction](https://modelcontextprotocol.io/) · [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk) |
 
-**Stateful Agents & Workflows**
+**Practice:** [Anthropic Prompt Engineering Interactive Tutorial (exercises in every chapter)](https://github.com/anthropics/prompt-eng-interactive-tutorial) · [Claude Cookbooks (run, then modify the notebooks)](https://github.com/anthropics/claude-cookbooks) · Build: a structured-output extractor (text → validated Pydantic model) with retries and a fallback model.
 
-**Practice:** [HF Agents Course (hands-on units + final assignment)](https://huggingface.co/learn/agents-course) · [LangChain Academy labs](https://academy.langchain.com/courses/intro-to-langgraph) · Build: a 3-step agent with tools and a human approval step before any action.
+**Stateful Agents & Workflows**
 
 | Topic | Free resources |
 |---|---|
@@ -158,9 +156,9 @@ This is where real AI engineering skills come fastest — enough to start workin
 | Error recovery | [Anthropic: Building effective agents](https://www.anthropic.com/engineering/building-effective-agents) · [HF Agents Course](https://huggingface.co/learn/agents-course) |
 | Human-in-the-Loop approval flow | [LangGraph: Human-in-the-loop](https://langchain-ai.github.io/langgraph/concepts/human_in_the_loop/) |
 
-**Production RAG**
+**Practice:** [HF Agents Course (hands-on units + final assignment)](https://huggingface.co/learn/agents-course) · [LangChain Academy labs](https://academy.langchain.com/courses/intro-to-langgraph) · Build: a 3-step agent with tools and a human approval step before any action.
 
-**Practice:** [HF Cookbook notebooks (reproduce, then swap one component at a time)](https://huggingface.co/learn/cookbook/en/advanced_rag) · Build: RAG over your own `notes/` folder with citations; compare chunk sizes and with/without reranking.
+**Production RAG**
 
 | Topic | Free resources |
 |---|---|
@@ -177,6 +175,8 @@ This is where real AI engineering skills come fastest — enough to start workin
 | Source citations & evidence grounding | [Claude Docs: Citations](https://docs.claude.com/en/docs/build-with-claude/citations) |
 | RAG framework (only if needed) | [LlamaIndex docs](https://docs.llamaindex.ai/) |
 
+**Practice:** [HF Cookbook notebooks (reproduce, then swap one component at a time)](https://huggingface.co/learn/cookbook/en/advanced_rag) · Build: RAG over your own `notes/` folder with citations; compare chunk sizes and with/without reranking.
+
 **Milestone & Portfolio Project 1:** A **Production RAG + Tool-Using Agent** (e.g. an internal knowledge assistant or a customer/ops workflow agent) — with a clean API, structured output, citations, a HITL approval step and a short demo video.
 
 ---
@@ -189,8 +189,6 @@ This stage is what separates a **reliable engineer** from a tutorial-learner.
 
 **Evals & Observability**
 
-**Practice:** [promptfoo examples](https://github.com/promptfoo/promptfoo/tree/main/examples) · Build: a 30-question golden set for your RAG and track the score on every commit.
-
 | Topic | Free resources |
 |---|---|
 | Golden test datasets, success criteria | [Claude Docs: Create strong empirical evaluations](https://docs.claude.com/en/docs/test-and-evaluate/develop-tests) |
@@ -201,9 +199,9 @@ This stage is what separates a **reliable engineer** from a tutorial-learner.
 | Prompt regression tests, model comparison | [promptfoo: Getting started](https://www.promptfoo.dev/docs/getting-started/) |
 | Tracing, logs, cost tracking | [Langfuse docs](https://langfuse.com/docs) · [OpenTelemetry Python](https://opentelemetry.io/docs/languages/python/) |
 
-**Cost, Latency & Safety**
+**Practice:** [promptfoo examples](https://github.com/promptfoo/promptfoo/tree/main/examples) · Build: a 30-question golden set for your RAG and track the score on every commit.
 
-**Practice:** Build: add caching + cheap/strong model routing to Project 1 and measure cost and latency before/after; try to break your own app with prompt injection.
+**Cost, Latency & Safety**
 
 | Topic | Free resources |
 |---|---|
@@ -216,6 +214,8 @@ This stage is what separates a **reliable engineer** from a tutorial-learner.
 | Guardrails, jailbreak mitigation | [Claude Docs: Mitigate jailbreaks](https://docs.claude.com/en/docs/test-and-evaluate/strengthen-guardrails/mitigate-jailbreaks) · [NeMo Guardrails](https://docs.nvidia.com/nemo/guardrails/) |
 | Output validation | [Pydantic: Validators](https://docs.pydantic.dev/latest/concepts/validators/) · [Instructor: Validation](https://python.useinstructor.com/concepts/reask_validation/) |
 
+**Practice:** Build: add caching + cheap/strong model routing to Project 1 and measure cost and latency before/after; try to break your own app with prompt injection.
+
 **Milestone & Portfolio Project 2:** Turn Project 1 into a **benchmarked & optimized Production AI Service** — a 50–100 question golden set with a before/after **accuracy, latency and cost** comparison report.
 
 ---
@@ -227,8 +227,6 @@ After the job-ready core, this stage builds the deep technical foundation that k
 **4.1 Math & Statistics (Code-First)**
 
 **Main resources:** [3Blue1Brown](https://www.3blue1brown.com/) · [Khan Academy Math](https://www.khanacademy.org/math) · [Mathematics for Machine Learning (free book)](https://mml-book.github.io/)
-
-**Practice:** [Deep-ML (linear algebra & ML coding problems)](https://www.deep-ml.com/) · [Khan Academy practice exercises](https://www.khanacademy.org/math/linear-algebra) · Implement every concept in NumPy (dot product, gradient descent from scratch).
 
 | Topic | Free resources |
 |---|---|
@@ -248,11 +246,11 @@ After the job-ready core, this stage builds the deep technical foundation that k
 | Learning rate | [Google MLCC: Hyperparameters](https://developers.google.com/machine-learning/crash-course/linear-regression/hyperparameters) |
 | Overfitting/underfitting | [Google MLCC: Overfitting](https://developers.google.com/machine-learning/crash-course/overfitting) |
 
+**Practice:** [Deep-ML (linear algebra & ML coding problems)](https://www.deep-ml.com/) · [Khan Academy practice exercises](https://www.khanacademy.org/math/linear-algebra) · Implement every concept in NumPy (dot product, gradient descent from scratch).
+
 **4.2 Machine Learning Fundamentals**
 
 **Main courses:** [Google ML Crash Course](https://developers.google.com/machine-learning/crash-course) · [Kaggle: Intro to ML](https://www.kaggle.com/learn/intro-to-machine-learning) · [ISLP (free book)](https://www.statlearning.com/)
-
-**Practice:** [Kaggle Learn exercises](https://www.kaggle.com/learn/intro-to-machine-learning) · [Kaggle: Titanic](https://www.kaggle.com/competitions/titanic) · [Kaggle: House Prices](https://www.kaggle.com/competitions/house-prices-advanced-regression-techniques)
 
 | Topic | Free resources |
 |---|---|
@@ -268,11 +266,11 @@ After the job-ready core, this stage builds the deep technical foundation that k
 | Feature engineering | [Kaggle: Feature Engineering](https://www.kaggle.com/learn/feature-engineering) |
 | Overfitting, data leakage, pipelines | [Kaggle: Intermediate ML](https://www.kaggle.com/learn/intermediate-machine-learning) |
 
+**Practice:** [Kaggle Learn exercises](https://www.kaggle.com/learn/intro-to-machine-learning) · [Kaggle: Titanic](https://www.kaggle.com/competitions/titanic) · [Kaggle: House Prices](https://www.kaggle.com/competitions/house-prices-advanced-regression-techniques)
+
 **4.3 NLP Basics**
 
 **Main courses:** [Hugging Face LLM Course](https://huggingface.co/learn/llm-course) · [Stanford CS224N](https://web.stanford.edu/class/cs224n/) · [Speech and Language Processing (free book)](https://web.stanford.edu/~jurafsky/slp3/)
-
-**Practice:** [HF LLM Course end-of-chapter quizzes](https://huggingface.co/learn/llm-course) · Build: compare TF-IDF search vs embedding search on the same documents.
 
 | Topic | Free resources |
 |---|---|
@@ -283,11 +281,11 @@ After the job-ready core, this stage builds the deep technical foundation that k
 | Semantic similarity | [Sentence Transformers docs](https://sbert.net/) |
 | Sequence modelling basics | [Colah: Understanding LSTMs](https://colah.github.io/posts/2015-08-Understanding-LSTMs/) |
 
+**Practice:** [HF LLM Course end-of-chapter quizzes](https://huggingface.co/learn/llm-course) · Build: compare TF-IDF search vs embedding search on the same documents.
+
 **4.4 Deep Learning + PyTorch**
 
 **Main courses:** [PyTorch Tutorials](https://pytorch.org/tutorials/) · [Learn PyTorch (Zero to Mastery, free book)](https://www.learnpytorch.io/) · [fast.ai](https://course.fast.ai/) · [Dive into Deep Learning](https://d2l.ai/)
-
-**Practice:** [Learn PyTorch exercises (every chapter)](https://github.com/mrdbourke/pytorch-deep-learning) · [Tensor Puzzles](https://github.com/srush/Tensor-Puzzles) · [D2L end-of-section exercises](https://d2l.ai/)
 
 | Topic | Free resources |
 |---|---|
@@ -304,6 +302,8 @@ After the job-ready core, this stage builds the deep technical foundation that k
 | Save/load checkpoints | [PyTorch: Save and Load the Model](https://pytorch.org/tutorials/beginner/basics/saveloadrun_tutorial.html) |
 | Free GPU practice | [Google Colab](https://colab.research.google.com/) · [Kaggle Notebooks](https://www.kaggle.com/docs/notebooks) |
 
+**Practice:** [Learn PyTorch exercises (every chapter)](https://github.com/mrdbourke/pytorch-deep-learning) · [Tensor Puzzles](https://github.com/srush/Tensor-Puzzles) · [D2L end-of-section exercises](https://d2l.ai/)
+
 Practice ideas: house price prediction, customer churn prediction, spam/sentiment classifier, MNIST digit classifier, a simple neural network in pure NumPy.
 
 **Milestone & Portfolio Project 3:** A clean **ML/DL model + pipeline** (e.g. tabular prediction or a text/DL classifier) — with reproducible code, an evaluation report, checkpoints and a prediction API.
@@ -317,8 +317,6 @@ Understanding model architecture makes it possible to decide **when to fine-tune
 **5.1 Transformers & LLM Internals**
 
 **Main resources:** [Karpathy: Neural Networks Zero to Hero](https://karpathy.ai/zero-to-hero.html) · [Stanford CS336](https://stanford-cs336.github.io/) · [Stanford CS25](https://web.stanford.edu/class/cs25/)
-
-**Practice:** [Build a Large Language Model From Scratch (code + exercises per chapter)](https://github.com/rasbt/LLMs-from-scratch) · Code along with [nanoGPT](https://github.com/karpathy/nanoGPT) and change one thing at a time.
 
 | Topic | Free resources |
 |---|---|
@@ -335,6 +333,8 @@ Understanding model architecture makes it possible to decide **when to fine-tune
 | Model size, RAM/VRAM, inference cost | [EleutherAI: Transformer Math 101](https://blog.eleuther.ai/transformer-math/) |
 | Open-weight vs hosted models & licenses | [HF: Model Cards](https://huggingface.co/docs/hub/model-cards) · [HF: Licenses](https://huggingface.co/docs/hub/repositories-licenses) |
 
+**Practice:** [Build a Large Language Model From Scratch (code + exercises per chapter)](https://github.com/rasbt/LLMs-from-scratch) · Code along with [nanoGPT](https://github.com/karpathy/nanoGPT) and change one thing at a time.
+
 Always check the current license, model card and commercial-use terms of every model (GPT, Claude, Llama, Qwen, Gemma, Mistral).
 
 Practice: implement a small self-attention module in PyTorch/NumPy; text classification with a pretrained transformer.
@@ -342,8 +342,6 @@ Practice: implement a small self-attention module in PyTorch/NumPy; text classif
 **5.2 Fine-Tuning (LoRA / QLoRA)**
 
 **Main course:** [HF LLM Course: Fine-tuning chapters](https://huggingface.co/learn/llm-course) · [Unsloth docs (free Colab notebooks)](https://docs.unsloth.ai/)
-
-**Practice:** [smol-course (hands-on fine-tuning exercises)](https://github.com/huggingface/smol-course) · [Unsloth notebooks](https://docs.unsloth.ai/)
 
 | Topic | Free resources |
 |---|---|
@@ -357,13 +355,13 @@ Practice: implement a small self-attention module in PyTorch/NumPy; text classif
 | TRL | [TRL docs](https://huggingface.co/docs/trl) |
 | GPU memory constraints, free compute | [Google Colab](https://colab.research.google.com/) · [Kaggle Notebooks](https://www.kaggle.com/docs/notebooks) |
 
+**Practice:** [smol-course (hands-on fine-tuning exercises)](https://github.com/huggingface/smol-course) · [Unsloth notebooks](https://docs.unsloth.ai/)
+
 Practice: LoRA fine-tune a suitable open-weight model on a permitted instruction dataset and compare it against the baseline.
 
 Fine-tuning is not the answer to every problem. In many use cases prompting or RAG gives better results at lower cost. Buying a local GPU is not necessary at the start; check the limits of available cloud notebooks/GPUs.
 
 **5.3 Serving & Production Deployment**
-
-**Practice:** Build: serve a small model with Ollama behind a FastAPI endpoint with auth + rate limiting, then load-test it and record latency/throughput.
 
 | Topic | Free resources |
 |---|---|
@@ -380,6 +378,8 @@ Fine-tuning is not the answer to every problem. In many use cases prompting or R
 | Logging and monitoring | [Python Logging HOWTO](https://docs.python.org/3/howto/logging.html) · [Prometheus overview](https://prometheus.io/docs/introduction/overview/) |
 | Local serving — Ollama / llama.cpp | [Ollama](https://ollama.com/) · [llama.cpp](https://github.com/ggml-org/llama.cpp) |
 | Production serving — vLLM / TGI | [vLLM Quickstart](https://docs.vllm.ai/en/latest/getting_started/quickstart.html) · [HF TGI](https://huggingface.co/docs/text-generation-inference/) |
+
+**Practice:** Build: serve a small model with Ollama behind a FastAPI endpoint with auth + rate limiting, then load-test it and record latency/throughput.
 
 Practice: serve a small open-weight model locally or in the cloud, call it through a FastAPI endpoint, and measure latency, memory and throughput.
 
@@ -398,6 +398,8 @@ Staying visible in the market while learning makes getting hired much easier.
 | 60–90 sec demo video | [OBS Studio](https://obsproject.com/) |
 | Remote job boards | [Wellfound](https://wellfound.com/jobs) · [YC Work at a Startup](https://www.workatastartup.com/) · [We Work Remotely](https://weworkremotely.com/) · [Remote OK](https://remoteok.com/) · [HN: Who is hiring](https://news.ycombinator.com/submitted?id=whoishiring) |
 | Staying up to date | [Simon Willison's blog](https://simonwillison.net/) · [Latent Space](https://www.latent.space/) · [HF Daily Papers](https://huggingface.co/papers) · [Chip Huyen's blog](https://huyenchip.com/blog/) |
+
+**Practice:** Write a proper README (setup, architecture, results) for your Week 1 exercises using [Make a README](https://www.makeareadme.com/) · draw Project 1's architecture in [Excalidraw](https://excalidraw.com/) or [Mermaid](https://mermaid.js.org/) · record a 60–90 sec demo with [OBS Studio](https://obsproject.com/) · send 5 targeted applications or outreach messages every week after Stage 2.
 
 **Proof of Work**
 - Every major project repo has a README, architecture diagram, setup guide and test/eval results
@@ -430,6 +432,8 @@ No need to learn all of these at once.
 | Multimodal LLMs, vision and audio | [HF Computer Vision Course](https://huggingface.co/learn/computer-vision-course) · [HF Audio Course](https://huggingface.co/learn/audio-course) |
 | LLM security | [OWASP GenAI Security Project](https://genai.owasp.org/) |
 
+**Practice:** [Gandalf (prompt-injection challenge game)](https://gandalf.lakera.ai/) · Build [GraphRAG](https://microsoft.github.io/graphrag/) over your own notes and compare it with your Stage 2 RAG · force schema-valid output with [Outlines](https://github.com/dottxt-ai/outlines) on a local model.
+
 **Model Training / Research**
 
 | Topic | Free resources |
@@ -440,9 +444,9 @@ No need to learn all of these at once.
 | Distributed training, checkpointing | [HF: The Ultra-Scale Playbook](https://huggingface.co/spaces/nanotron/ultrascale-playbook) |
 | Research paper reproduction | [HF Daily Papers](https://huggingface.co/papers) · [nanoGPT](https://github.com/karpathy/nanoGPT) |
 
-**AI Infrastructure**
+**Practice:** Train [nanoGPT](https://github.com/karpathy/nanoGPT) on your own dataset · study [modded-nanogpt (speedrun)](https://github.com/KellerJordan/modded-nanogpt) and try one of its tricks · read [llm.c](https://github.com/karpathy/llm.c) · reproduce one result from a paper on [HF Daily Papers](https://huggingface.co/papers).
 
-**Practice:** [GPU Puzzles](https://github.com/srush/GPU-Puzzles)
+**AI Infrastructure**
 
 | Topic | Free resources |
 |---|---|
@@ -453,6 +457,8 @@ No need to learn all of these at once.
 | Tensor parallelism, distributed inference | [HF: The Ultra-Scale Playbook](https://huggingface.co/spaces/nanotron/ultrascale-playbook) |
 | Quantization methods | [Maarten Grootendorst: Visual Guide to Quantization](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-quantization) |
 | Kubernetes | [Kubernetes Basics tutorial](https://kubernetes.io/docs/tutorials/kubernetes-basics/) |
+
+**Practice:** [GPU Puzzles](https://github.com/srush/GPU-Puzzles)
 
 CUDA/C++/distributed training are specialized advanced topics — not required at the start.
 
