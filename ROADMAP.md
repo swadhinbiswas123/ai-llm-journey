@@ -1,26 +1,26 @@
 # AI & LLM Engineer — Full-Proof Learning Roadmap (Job-Friendly + Future-Secure)
 
-## তোমার লক্ষ্য
+## Goal
 
-AI/LLM field-এ একাধিক career path আছে:
+There are several career paths in the AI/LLM field:
 
-| Role | কাজ |
+| Role | What they do |
 |---|---|
-| AI Application Engineer | Existing AI models/API দিয়ে product বানানো |
-| LLM Engineer | LLM integration, RAG, agents, fine-tuning, evaluation ও serving |
-| Machine Learning Engineer | ML model train ও deploy করা |
-| Deep Learning Engineer | Neural networks ও deep learning system তৈরি |
-| AI Researcher | নতুন model/algorithm নিয়ে research করা |
-| AI Infrastructure Engineer | GPU, distributed training ও inference optimize করা |
+| AI Application Engineer | Build products on top of existing AI models/APIs |
+| LLM Engineer | LLM integration, RAG, agents, fine-tuning, evaluation and serving |
+| Machine Learning Engineer | Train and deploy ML models |
+| Deep Learning Engineer | Build neural networks and deep learning systems |
+| AI Researcher | Research new models/algorithms |
+| AI Infrastructure Engineer | Optimize GPUs, distributed training and inference |
 
-**তোমার জন্য recommendation:** তোমার JavaScript, React, Node.js ও backend experience কাজে লাগিয়ে প্রথমে **AI Application Engineer** হিসেবে job-ready হও (Stage 1–3, প্রায় 12 সপ্তাহ)। এরপর Math, Machine Learning, Deep Learning, Transformers ও fine-tuning শিখে **LLM Engineer**-এর deep, future-proof skill তৈরি করো (Stage 4–5)।
+**My path:** Leverage my existing JavaScript, React, Node.js and backend experience to become a job-ready **AI Application Engineer** first (Stages 1–3, ~12 weeks). Then build deep, future-proof **LLM Engineer** skills through math, machine learning, deep learning, transformers and fine-tuning (Stages 4–5).
 
-এই roadmap-এর মূল নীতি:
-- **আগে job-ready core, পরে deep foundation** — দ্রুত real AI engineering skill, যা দিয়ে remote role বা client workflow-এ কাজ শুরু করা যায়।
-- **Wrapper developer না, reliable engineer** — evals, cost/latency ও security শেখাই তোমাকে tutorial-learner-দের থেকে আলাদা করবে।
-- **Career execution parallel-এ চলবে** — Stage 2-এর পর থেকেই proof of work ও outreach।
+Core principles of this roadmap:
+- **Job-ready core first, deep foundation second** — get real AI engineering skills fast, enough to start working in remote roles or client workflows.
+- **A reliable engineer, not a wrapper developer** — evals, cost/latency and security are what separate engineers from tutorial-learners.
+- **Career execution runs in parallel** — proof of work and outreach start right after Stage 2.
 
-তুমি AI-powered SaaS (AI Business Growth Advisor) বানাতে চাও, তাই product engineering দিয়ে শুরু করে ধীরে ধীরে model engineering-এ যাওয়াই সবচেয়ে practical।
+The long-term goal is an AI-powered SaaS (AI Business Growth Advisor), so starting with product engineering and moving gradually into model engineering is the most practical progression.
 
 ---
 
@@ -39,18 +39,18 @@ Stage 5: Transformers, Fine-Tuning & Model Serving  (Weeks 23–32)  ← Senior/
   ↓
 Advanced Specialization
 
-Stage 6: Job & Career Execution — Stage 2-এর পর থেকে continuous (parallel track)
+Stage 6: Job & Career Execution — continuous from Stage 2 onwards (parallel track)
 ```
 
 ---
 
 ## 2. Stage-by-Stage Learning Plan
 
-> প্রতিটি topic-এর পাশে free resource দেওয়া আছে। প্রথম link-টা দিয়ে শুরু করো; বাকিগুলো বিকল্প বা আরও গভীরে যাওয়ার জন্য। সব link free (কিছু site-এ শুধু free account লাগতে পারে)।
+> Every topic has free resources next to it. Start with the first link; the others are alternatives or go deeper. All links are free (some sites may require a free account).
 
 ### Stage 1 — Python & Backend-Ready Foundation (Weeks 1–3)
 
-তোমার backend/JS experience থাকায় Python-এর basic syntax আর OOP সহজেই ধরে ফেলবে। এই stage-এ শুধু syntax না—**production coding habit** তৈরি করো।
+With a backend/JS background, Python syntax and OOP come quickly. The real goal of this stage is building **production coding habits**, not just learning syntax.
 
 **Main courses:** [CS50 Python](https://cs50.harvard.edu/python/) · [Official Python Tutorial](https://docs.python.org/3/tutorial/) · [Exercism Python (practice)](https://exercism.org/tracks/python)
 
@@ -67,15 +67,15 @@ Stage 6: Job & Career Execution — Stage 2-এর পর থেকে continuou
 | File handling, JSON | [Python Tutorial: Input and Output](https://docs.python.org/3/tutorial/inputoutput.html) |
 | Iterators, generators | [Real Python: Generators](https://realpython.com/introduction-to-python-generators/) |
 | Type hints | [mypy Type Hints Cheat Sheet](https://mypy.readthedocs.io/en/stable/cheat_sheet_py3.html) · [typing docs](https://docs.python.org/3/library/typing.html) |
-| async/await (LLM API call ও concurrent request-এর জন্য জরুরি) | [Real Python: Async IO](https://realpython.com/async-io-python/) · [asyncio docs](https://docs.python.org/3/library/asyncio.html) |
+| async/await (essential for LLM API calls & concurrent requests) | [Real Python: Async IO](https://realpython.com/async-io-python/) · [asyncio docs](https://docs.python.org/3/library/asyncio.html) |
 | HTTP requests and APIs | [HTTPX docs (sync + async)](https://www.python-httpx.org/) · [Requests Quickstart](https://requests.readthedocs.io/en/latest/user/quickstart/) |
 
 **Modern Python Workflow**
 
 | Topic | Free resources |
 |---|---|
-| `uv` — environment ও package management | [uv: Getting Started](https://docs.astral.sh/uv/getting-started/) · [uv: Projects guide](https://docs.astral.sh/uv/guides/projects/) |
-| Pydantic — schema validation ও typed models | [Pydantic: Models](https://docs.pydantic.dev/latest/concepts/models/) |
+| `uv` — environment & package management | [uv: Getting Started](https://docs.astral.sh/uv/getting-started/) · [uv: Projects guide](https://docs.astral.sh/uv/guides/projects/) |
+| Pydantic — schema validation & typed models | [Pydantic: Models](https://docs.pydantic.dev/latest/concepts/models/) |
 | Config / `.env` handling | [Pydantic Settings](https://docs.pydantic.dev/latest/concepts/pydantic_settings/) |
 | FastAPI | [FastAPI Tutorial – User Guide](https://fastapi.tiangolo.com/tutorial/) |
 | Git basics | [Pro Git book](https://git-scm.com/book/en/v2) · [Learn Git Branching (interactive)](https://learngitbranching.js.org/) |
@@ -90,7 +90,7 @@ Stage 6: Job & Career Execution — Stage 2-এর পর থেকে continuou
 |---|---|
 | SQL queries (SELECT, WHERE, ORDER BY) | [SQLBolt (interactive)](https://sqlbolt.com/) · [Kaggle: Intro to SQL](https://www.kaggle.com/learn/intro-to-sql) |
 | JOIN, GROUP BY, aggregation | [PostgreSQL Tutorial (site)](https://www.postgresqltutorial.com/) · [Kaggle: Advanced SQL](https://www.kaggle.com/learn/advanced-sql) |
-| Index-এর idea | [Use The Index, Luke](https://use-the-index-luke.com/) |
+| How indexes work | [Use The Index, Luke](https://use-the-index-luke.com/) |
 | PostgreSQL basics | [Official PostgreSQL Tutorial](https://www.postgresql.org/docs/current/tutorial.html) |
 | NumPy arrays, shapes | [NumPy: Absolute Beginners](https://numpy.org/doc/stable/user/absolute_beginners.html) |
 | Broadcasting | [NumPy: Broadcasting](https://numpy.org/doc/stable/user/basics.broadcasting.html) |
@@ -98,29 +98,29 @@ Stage 6: Job & Career Execution — Stage 2-এর পর থেকে continuou
 | Missing values, data cleaning | [pandas: Missing data](https://pandas.pydata.org/docs/user_guide/missing_data.html) · [Kaggle: Data Cleaning](https://www.kaggle.com/learn/data-cleaning) |
 | Filtering, grouping, aggregation | [pandas: Group by](https://pandas.pydata.org/docs/user_guide/groupby.html) |
 | Basic visualization | [Matplotlib Quick Start](https://matplotlib.org/stable/users/explain/quick_start.html) · [Kaggle: Data Visualization](https://www.kaggle.com/learn/data-visualization) |
-| Data leakage এড়ানো | [Kaggle: Data Leakage](https://www.kaggle.com/code/alexisbcook/data-leakage) |
+| Avoiding data leakage | [Kaggle: Data Leakage](https://www.kaggle.com/code/alexisbcook/data-leakage) |
 
-**Milestone & Mini-Project:** একটি clean FastAPI service + data cleaning/summary script (JSON/CSV business dataset read, clean, summarize, save)। `src/` structure, Pydantic models, `uv` দিয়ে setup—messy notebook-only habit না।
+**Milestone & Mini-Project:** A clean FastAPI service + data cleaning/summary script (read, clean, summarize and save a JSON/CSV business dataset). `src/` structure, Pydantic models, set up with `uv` — no messy notebook-only habits.
 
 ---
 
 ### Stage 2 — Applied LLM Engineering, Agents & RAG (Weeks 4–9) — First Job-Ready Core
 
-এখানেই সবচেয়ে দ্রুত real AI engineering skill পাবে, যা দিয়ে remote role বা client workflow-এ কাজ শুরু করা যায়।
+This is where real AI engineering skills come fastest — enough to start working in remote roles or client workflows.
 
 **Main courses:** [Anthropic Courses (GitHub)](https://github.com/anthropics/courses) · [Hugging Face Agents Course](https://huggingface.co/learn/agents-course) · [DeepLearning.AI Short Courses](https://www.deeplearning.ai/short-courses/)
 
-**LLM Concepts Primer (API ব্যবহারের জন্য যতটুকু দরকার)**
+**LLM Concepts Primer (just enough to use APIs well)**
 
 | Topic | Free resources |
 |---|---|
-| LLM কী, কীভাবে কাজ করে (overview) | [Karpathy: Intro to LLMs (video)](https://www.youtube.com/watch?v=zjkBMFhNj_g) |
-| Token | [Tiktokenizer (interactive)](https://tiktokenizer.vercel.app/) |
+| What an LLM is and how it works (overview) | [Karpathy: Intro to LLMs (video)](https://www.youtube.com/watch?v=zjkBMFhNj_g) |
+| Tokens | [Tiktokenizer (interactive)](https://tiktokenizer.vercel.app/) |
 | Context window | [Claude Docs: Context windows](https://docs.claude.com/en/docs/build-with-claude/context-windows) |
-| Chat templates ও message roles | [HF: Chat templates](https://huggingface.co/docs/transformers/main/en/chat_templating) |
+| Chat templates & message roles | [HF: Chat templates](https://huggingface.co/docs/transformers/main/en/chat_templating) |
 | Temperature, top-k, top-p | [HF Blog: How to generate text](https://huggingface.co/blog/how-to-generate) |
-| Hallucination কেন হয় ও কমানো | [Claude Docs: Reduce hallucinations](https://docs.claude.com/en/docs/test-and-evaluate/strengthen-guardrails/reduce-hallucinations) |
-| Hosted vs open-weight; size বনাম cost/latency | [Artificial Analysis (model comparison)](https://artificialanalysis.ai/) · [HF Models](https://huggingface.co/models) |
+| Why hallucinations happen & how to reduce them | [Claude Docs: Reduce hallucinations](https://docs.claude.com/en/docs/test-and-evaluate/strengthen-guardrails/reduce-hallucinations) |
+| Hosted vs open-weight; size vs cost/latency | [Artificial Analysis (model comparison)](https://artificialanalysis.ai/) · [HF Models](https://huggingface.co/models) |
 
 **LLM APIs, Structured Outputs & Tools**
 
@@ -131,7 +131,7 @@ Stage 6: Job & Career Execution — Stage 2-এর পর থেকে continuou
 | Prompt design | [Anthropic Prompt Engineering Interactive Tutorial](https://github.com/anthropics/prompt-eng-interactive-tutorial) · [Claude Docs: Prompt engineering](https://docs.claude.com/en/docs/build-with-claude/prompt-engineering/overview) · [Prompting Guide](https://www.promptingguide.ai/) |
 | Structured outputs / strict JSON schema | [Instructor docs](https://python.useinstructor.com/) · [OpenAI: Structured Outputs](https://platform.openai.com/docs/guides/structured-outputs) |
 | Tool/function calling | [Claude Docs: Tool use](https://docs.claude.com/en/docs/agents-and-tools/tool-use/overview) · [OpenAI: Function calling](https://platform.openai.com/docs/guides/function-calling) |
-| Conversation history ও context management | [Anthropic: Effective context engineering](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) |
+| Conversation history & context management | [Anthropic: Effective context engineering](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) |
 | Retries, timeouts, rate limits, fallbacks | [Claude Docs: Rate limits](https://docs.claude.com/en/api/rate-limits) · [Tenacity (retry library)](https://tenacity.readthedocs.io/) · [LiteLLM: Fallbacks/Routing](https://docs.litellm.ai/) |
 | MCP (Model Context Protocol) | [MCP: Introduction](https://modelcontextprotocol.io/) · [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk) |
 
@@ -139,7 +139,7 @@ Stage 6: Job & Career Execution — Stage 2-এর পর থেকে continuou
 
 | Topic | Free resources |
 |---|---|
-| কখন agent, কখন simple workflow | [Anthropic: Building effective agents](https://www.anthropic.com/engineering/building-effective-agents) |
+| When to use an agent vs a simple workflow | [Anthropic: Building effective agents](https://www.anthropic.com/engineering/building-effective-agents) |
 | Multi-step agent logic (LangGraph) | [LangChain Academy: Intro to LangGraph (free course)](https://academy.langchain.com/courses/intro-to-langgraph) · [LangGraph docs](https://langchain-ai.github.io/langgraph/) |
 | Multi-step agent logic (PydanticAI) | [PydanticAI docs](https://ai.pydantic.dev/) |
 | State management, persistence | [LangGraph: Persistence](https://langchain-ai.github.io/langgraph/concepts/persistence/) |
@@ -151,25 +151,25 @@ Stage 6: Job & Career Execution — Stage 2-এর পর থেকে continuou
 | Topic | Free resources |
 |---|---|
 | Embedding models, dense vectors | [Sentence Transformers docs](https://sbert.net/) · [MTEB Leaderboard (model choice)](https://huggingface.co/spaces/mteb/leaderboard) |
-| Chunking strategies ও metadata | [Pinecone: Chunking strategies](https://www.pinecone.io/learn/chunking-strategies/) |
+| Chunking strategies & metadata | [Pinecone: Chunking strategies](https://www.pinecone.io/learn/chunking-strategies/) |
 | Vector similarity, cosine similarity | [Pinecone: Vector similarity explained](https://www.pinecone.io/learn/vector-similarity/) |
-| Vector indexes (HNSW ইত্যাদি) | [Pinecone: Faiss/Vector search series](https://www.pinecone.io/learn/series/faiss/) |
+| Vector indexes (HNSW etc.) | [Pinecone: Faiss/Vector search series](https://www.pinecone.io/learn/series/faiss/) |
 | Vector DB — Qdrant | [Qdrant docs](https://qdrant.tech/documentation/) |
 | Vector DB — pgvector | [pgvector README](https://github.com/pgvector/pgvector) |
 | Experiments — FAISS / Chroma | [FAISS](https://faiss.ai/) · [Chroma docs](https://docs.trychroma.com/) |
 | Hybrid search (BM25 + semantic) | [Qdrant: Hybrid search](https://qdrant.tech/articles/hybrid-search/) · [Elastic: BM25 explained](https://www.elastic.co/blog/practical-bm25-part-2-the-bm25-algorithm-and-its-variables) |
 | Reranking | [Pinecone: Rerankers](https://www.pinecone.io/learn/series/rag/rerankers/) |
 | Context construction / better retrieval | [Anthropic: Contextual Retrieval](https://www.anthropic.com/news/contextual-retrieval) · [HF Cookbook: Advanced RAG](https://huggingface.co/learn/cookbook/en/advanced_rag) |
-| Source citations ও evidence grounding | [Claude Docs: Citations](https://docs.claude.com/en/docs/build-with-claude/citations) |
-| RAG framework (প্রয়োজন হলে) | [LlamaIndex docs](https://docs.llamaindex.ai/) |
+| Source citations & evidence grounding | [Claude Docs: Citations](https://docs.claude.com/en/docs/build-with-claude/citations) |
+| RAG framework (only if needed) | [LlamaIndex docs](https://docs.llamaindex.ai/) |
 
-**Milestone & Portfolio Project 1:** একটি **Production RAG + Tool-Using Agent** (যেমন internal knowledge assistant বা customer/ops workflow agent) — clean API, structured output, citation, HITL approval step এবং short demo video সহ।
+**Milestone & Portfolio Project 1:** A **Production RAG + Tool-Using Agent** (e.g. an internal knowledge assistant or a customer/ops workflow agent) — with a clean API, structured output, citations, a HITL approval step and a short demo video.
 
 ---
 
 ### Stage 3 — Evaluation, Cost/Latency & Reliability Engineering (Weeks 10–12) — Hiring Differentiator
 
-এই stage তোমাকে tutorial-learner-দের থেকে আলাদা করে **reliable engineer** হিসেবে দাঁড় করাবে।
+This stage is what separates a **reliable engineer** from a tutorial-learner.
 
 **Must-read:** [Hamel Husain: Your AI Product Needs Evals](https://hamel.dev/blog/posts/evals/) · [Applied LLMs: What We Learned from a Year of Building](https://applied-llms.org/)
 
@@ -179,9 +179,9 @@ Stage 6: Job & Career Execution — Stage 2-এর পর থেকে continuou
 |---|---|
 | Golden test datasets, success criteria | [Claude Docs: Create strong empirical evaluations](https://docs.claude.com/en/docs/test-and-evaluate/develop-tests) |
 | Task-specific metrics | [OpenAI: Evals guide](https://platform.openai.com/docs/guides/evals) |
-| RAG retrieval ও answer metrics | [Ragas: Metrics](https://docs.ragas.io/en/stable/concepts/metrics/) |
+| RAG retrieval & answer metrics | [Ragas: Metrics](https://docs.ragas.io/en/stable/concepts/metrics/) |
 | Hallucination / faithfulness checks | [Ragas: Faithfulness](https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/faithfulness/) |
-| Human evaluation ও LLM-as-judge limitations | [Hamel Husain: LLM-as-a-Judge](https://hamel.dev/blog/posts/llm-judge/) · [Eugene Yan: Evaluating LLM-evaluators](https://eugeneyan.com/writing/llm-evaluators/) |
+| Human evaluation & LLM-as-judge limitations | [Hamel Husain: LLM-as-a-Judge](https://hamel.dev/blog/posts/llm-judge/) · [Eugene Yan: Evaluating LLM-evaluators](https://eugeneyan.com/writing/llm-evaluators/) |
 | Prompt regression tests, model comparison | [promptfoo: Getting started](https://www.promptfoo.dev/docs/getting-started/) |
 | Tracing, logs, cost tracking | [Langfuse docs](https://langfuse.com/docs) · [OpenTelemetry Python](https://opentelemetry.io/docs/languages/python/) |
 
@@ -191,20 +191,20 @@ Stage 6: Job & Career Execution — Stage 2-এর পর থেকে continuou
 |---|---|
 | Model routing (cheap vs strong) | [RouteLLM](https://github.com/lm-sys/RouteLLM) · [LiteLLM: Router](https://docs.litellm.ai/docs/routing) |
 | Prompt caching | [Claude Docs: Prompt caching](https://docs.claude.com/en/docs/build-with-claude/prompt-caching) · [OpenAI: Prompt caching](https://platform.openai.com/docs/guides/prompt-caching) |
-| Token ও latency optimization | [Claude Docs: Reduce latency](https://docs.claude.com/en/docs/test-and-evaluate/strengthen-guardrails/reduce-latency) · [OpenAI: Latency optimization](https://platform.openai.com/docs/guides/latency-optimization) |
+| Token & latency optimization | [Claude Docs: Reduce latency](https://docs.claude.com/en/docs/test-and-evaluate/strengthen-guardrails/reduce-latency) · [OpenAI: Latency optimization](https://platform.openai.com/docs/guides/latency-optimization) |
 | Async workers / queues | [FastAPI: Background Tasks](https://fastapi.tiangolo.com/tutorial/background-tasks/) · [Celery: First steps](https://docs.celeryq.dev/en/stable/getting-started/first-steps-with-celery.html) |
 | Prompt injection defense | [OWASP Top 10 for LLM Apps](https://genai.owasp.org/llm-top-10/) · [Simon Willison: Prompt injection series](https://simonwillison.net/series/prompt-injection/) |
 | PII handling | [Microsoft Presidio](https://microsoft.github.io/presidio/) |
 | Guardrails, jailbreak mitigation | [Claude Docs: Mitigate jailbreaks](https://docs.claude.com/en/docs/test-and-evaluate/strengthen-guardrails/mitigate-jailbreaks) · [NeMo Guardrails](https://docs.nvidia.com/nemo/guardrails/) |
 | Output validation | [Pydantic: Validators](https://docs.pydantic.dev/latest/concepts/validators/) · [Instructor: Validation](https://python.useinstructor.com/concepts/reask_validation/) |
 
-**Milestone & Portfolio Project 2:** Project 1-কে **benchmark ও optimize করা Production AI Service**-এ রূপ দাও — 50–100 test question-এর golden set দিয়ে before/after **accuracy, latency ও cost** comparison report।
+**Milestone & Portfolio Project 2:** Turn Project 1 into a **benchmarked & optimized Production AI Service** — a 50–100 question golden set with a before/after **accuracy, latency and cost** comparison report.
 
 ---
 
 ### Stage 4 — Math, Classical ML, NLP & Deep Learning / PyTorch (Weeks 13–22) — Deep Future-Proof Base
 
-Job-ready core-এর পর এই ধাপ তোমাকে surface-level wrapper dev না বানিয়ে deep technical foundation দেবে। Math সবসময় **code-first**—code দিয়ে concept verify করবে।
+After the job-ready core, this stage builds the deep technical foundation that keeps me from being a surface-level wrapper developer. Math is always **code-first** — verify every concept in code.
 
 **4.1 Math & Statistics (Code-First)**
 
@@ -242,7 +242,7 @@ Job-ready core-এর পর এই ধাপ তোমাকে surface-level w
 | Dimensionality reduction, PCA | [scikit-learn: Decomposition (PCA)](https://scikit-learn.org/stable/modules/decomposition.html) · [StatQuest YouTube](https://www.youtube.com/@statquest) |
 | Train/validation/test, cross-validation | [scikit-learn: Cross-validation](https://scikit-learn.org/stable/modules/cross_validation.html) |
 | Accuracy, precision, recall, F1, confusion matrix, ROC-AUC | [Google MLCC: Classification](https://developers.google.com/machine-learning/crash-course/classification) |
-| MAE/MSE ও সব metrics reference | [scikit-learn: Model evaluation](https://scikit-learn.org/stable/modules/model_evaluation.html) |
+| MAE/MSE & full metrics reference | [scikit-learn: Model evaluation](https://scikit-learn.org/stable/modules/model_evaluation.html) |
 | Feature engineering | [Kaggle: Feature Engineering](https://www.kaggle.com/learn/feature-engineering) |
 | Overfitting, data leakage, pipelines | [Kaggle: Intermediate ML](https://www.kaggle.com/learn/intermediate-machine-learning) |
 
@@ -278,15 +278,15 @@ Job-ready core-এর পর এই ধাপ তোমাকে surface-level w
 | Save/load checkpoints | [PyTorch: Save and Load the Model](https://pytorch.org/tutorials/beginner/basics/saveloadrun_tutorial.html) |
 | Free GPU practice | [Google Colab](https://colab.research.google.com/) · [Kaggle Notebooks](https://www.kaggle.com/docs/notebooks) |
 
-Practice ideas: house price prediction, customer churn prediction, spam/sentiment classifier, MNIST digit classifier, NumPy দিয়ে simple neural network।
+Practice ideas: house price prediction, customer churn prediction, spam/sentiment classifier, MNIST digit classifier, a simple neural network in pure NumPy.
 
-**Milestone & Portfolio Project 3:** একটি clean **ML/DL model + pipeline** (যেমন tabular prediction বা text/DL classifier) — reproducible code, evaluation report, checkpoint এবং prediction API সহ।
+**Milestone & Portfolio Project 3:** A clean **ML/DL model + pipeline** (e.g. tabular prediction or a text/DL classifier) — with reproducible code, an evaluation report, checkpoints and a prediction API.
 
 ---
 
 ### Stage 5 — Transformers, Fine-Tuning & Model Serving (Weeks 23–32) — Senior/LLM Engineer Depth
 
-এখানে model architecture বুঝে সিদ্ধান্ত নিতে পারবে: **কখন fine-tune, কখন RAG/prompting**, এবং কীভাবে reliably serve/deploy করতে হয়।
+Understanding model architecture makes it possible to decide **when to fine-tune vs when to use RAG/prompting**, and how to serve and deploy models reliably.
 
 **5.1 Transformers & LLM Internals**
 
@@ -294,7 +294,7 @@ Practice ideas: house price prediction, customer churn prediction, spam/sentimen
 
 | Topic | Free resources |
 |---|---|
-| RNN/LSTM-এর basic idea | [Colah: Understanding LSTMs](https://colah.github.io/posts/2015-08-Understanding-LSTMs/) |
+| RNN/LSTM basics | [Colah: Understanding LSTMs](https://colah.github.io/posts/2015-08-Understanding-LSTMs/) |
 | Attention: Query, Key, Value | [3B1B: Attention in transformers](https://www.3blue1brown.com/lessons/attention) · [Illustrated Transformer](https://jalammar.github.io/illustrated-transformer/) |
 | Scaled dot-product, self-attention, multi-head | [Attention Is All You Need (paper)](https://arxiv.org/abs/1706.03762) · [The Annotated Transformer (code)](https://nlp.seas.harvard.edu/annotated-transformer/) |
 | Positional encoding | [HF Blog: Designing Positional Encoding](https://huggingface.co/blog/designing-positional-encoding) |
@@ -307,9 +307,9 @@ Practice ideas: house price prediction, customer churn prediction, spam/sentimen
 | Model size, RAM/VRAM, inference cost | [EleutherAI: Transformer Math 101](https://blog.eleuther.ai/transformer-math/) |
 | Open-weight vs hosted models & licenses | [HF: Model Cards](https://huggingface.co/docs/hub/model-cards) · [HF: Licenses](https://huggingface.co/docs/hub/repositories-licenses) |
 
-প্রতিটি model-এর (GPT, Claude, Llama, Qwen, Gemma, Mistral) current license, model card ও commercial-use terms যাচাই করবে।
+Always check the current license, model card and commercial-use terms of every model (GPT, Claude, Llama, Qwen, Gemma, Mistral).
 
-Practice: PyTorch/NumPy দিয়ে ছোট self-attention implementation, pretrained transformer দিয়ে text classification।
+Practice: implement a small self-attention module in PyTorch/NumPy; text classification with a pretrained transformer.
 
 **5.2 Fine-Tuning (LoRA / QLoRA)**
 
@@ -317,19 +317,19 @@ Practice: PyTorch/NumPy দিয়ে ছোট self-attention implementation,
 
 | Topic | Free resources |
 |---|---|
-| Pretraining vs fine-tuning; SFT ও instruction tuning | [TRL: SFT Trainer](https://huggingface.co/docs/trl/sft_trainer) |
+| Pretraining vs fine-tuning; SFT & instruction tuning | [TRL: SFT Trainer](https://huggingface.co/docs/trl/sft_trainer) |
 | Dataset preparation and quality | [HF Datasets docs](https://huggingface.co/docs/datasets/) |
 | Overfitting, catastrophic forgetting | [Paper: LoRA Learns Less and Forgets Less](https://arxiv.org/abs/2405.09673) |
-| Baseline vs fine-tuned evaluation | [promptfoo](https://www.promptfoo.dev/docs/getting-started/) (Stage 3-এর eval setup reuse করো) |
+| Baseline vs fine-tuned evaluation | [promptfoo](https://www.promptfoo.dev/docs/getting-started/) (reuse the Stage 3 eval setup) |
 | Hugging Face Transformers, Trainer | [Transformers docs](https://huggingface.co/docs/transformers) |
 | PEFT, LoRA | [PEFT: LoRA conceptual guide](https://huggingface.co/docs/peft/main/en/conceptual_guides/lora) · [LoRA paper](https://arxiv.org/abs/2106.09685) |
 | QLoRA, 4-bit training | [HF Blog: 4-bit & QLoRA](https://huggingface.co/blog/4bit-transformers-bitsandbytes) · [QLoRA paper](https://arxiv.org/abs/2305.14314) |
 | TRL | [TRL docs](https://huggingface.co/docs/trl) |
 | GPU memory constraints, free compute | [Google Colab](https://colab.research.google.com/) · [Kaggle Notebooks](https://www.kaggle.com/docs/notebooks) |
 
-Practice: Permitted instruction dataset দিয়ে একটি suitable open-weight model LoRA fine-tune করে baseline-এর সঙ্গে compare করো।
+Practice: LoRA fine-tune a suitable open-weight model on a permitted instruction dataset and compare it against the baseline.
 
-Fine-tuning সব সমস্যার সমাধান নয়। অনেক use case-এ prompting বা RAG কম খরচে ভালো ফল দেয়। শুরুতেই local GPU কেনা জরুরি নয়; available cloud notebook/GPU limits যাচাই করো।
+Fine-tuning is not the answer to every problem. In many use cases prompting or RAG gives better results at lower cost. Buying a local GPU is not necessary at the start; check the limits of available cloud notebooks/GPUs.
 
 **5.3 Serving & Production Deployment**
 
@@ -349,42 +349,42 @@ Fine-tuning সব সমস্যার সমাধান নয়। অন�
 | Local serving — Ollama / llama.cpp | [Ollama](https://ollama.com/) · [llama.cpp](https://github.com/ggml-org/llama.cpp) |
 | Production serving — vLLM / TGI | [vLLM Quickstart](https://docs.vllm.ai/en/latest/getting_started/quickstart.html) · [HF TGI](https://huggingface.co/docs/text-generation-inference/) |
 
-Practice: Small open-weight model local/cloud environment-এ serve করে FastAPI endpoint দিয়ে call করো; latency, memory ও throughput measure করো।
+Practice: serve a small open-weight model locally or in the cloud, call it through a FastAPI endpoint, and measure latency, memory and throughput.
 
-**Milestone & Capstone Project: AI Business Growth Advisor** — research pipeline + evidence/analysis + RAG/LLM + deterministic scoring + report/dashboard/workflow; সাথে architecture diagram, eval results ও live walkthrough। (Architecture: Section 6 দেখো)
+**Milestone & Capstone Project: AI Business Growth Advisor** — research pipeline + evidence/analysis + RAG/LLM + deterministic scoring + report/dashboard/workflow; with an architecture diagram, eval results and a live walkthrough. (Architecture: see Section 6)
 
 ---
 
-### Stage 6 — Ongoing Job & Career Execution (Stage 2-এর পর থেকে Continuous)
+### Stage 6 — Ongoing Job & Career Execution (Continuous, from Stage 2 onwards)
 
-Skill শেখার পাশাপাশি market-এ visible থাকলে job পাওয়া অনেক সহজ হয়।
+Staying visible in the market while learning makes getting hired much easier.
 
 | Topic | Free resources |
 |---|---|
-| README লেখা | [Make a README](https://www.makeareadme.com/) |
-| Architecture diagram | [Excalidraw](https://excalidraw.com/) · [Mermaid (diagram as code, GitHub-এ render হয়)](https://mermaid.js.org/) |
+| Writing a good README | [Make a README](https://www.makeareadme.com/) |
+| Architecture diagrams | [Excalidraw](https://excalidraw.com/) · [Mermaid (diagrams as code, renders on GitHub)](https://mermaid.js.org/) |
 | 60–90 sec demo video | [OBS Studio](https://obsproject.com/) |
 | Remote job boards | [Wellfound](https://wellfound.com/jobs) · [YC Work at a Startup](https://www.workatastartup.com/) · [We Work Remotely](https://weworkremotely.com/) · [Remote OK](https://remoteok.com/) · [HN: Who is hiring](https://news.ycombinator.com/submitted?id=whoishiring) |
-| Up-to-date থাকা | [Simon Willison's blog](https://simonwillison.net/) · [Latent Space](https://www.latent.space/) · [HF Daily Papers](https://huggingface.co/papers) · [Chip Huyen's blog](https://huyenchip.com/blog/) |
+| Staying up to date | [Simon Willison's blog](https://simonwillison.net/) · [Latent Space](https://www.latent.space/) · [HF Daily Papers](https://huggingface.co/papers) · [Chip Huyen's blog](https://huyenchip.com/blog/) |
 
 **Proof of Work**
-- প্রতিটি বড় project-এর GitHub repo-তে README, architecture diagram, setup guide, test/eval results
-- 60–90 second English demo video
+- Every major project repo has a README, architecture diagram, setup guide and test/eval results
+- A 60–90 second English demo video
 
 **Targeted Remote Outreach**
 - Wellfound, YC Startup Jobs (Work at a Startup), remote job boards
-- LinkedIn/X-এ relevant AI/backend/agent role-এ apply
-- CTO/founder-দের সাথে focused technical outreach (তোমার project/eval result দেখিয়ে)
+- Apply to relevant AI/backend/agent roles on LinkedIn/X
+- Focused technical outreach to CTOs/founders (showing project and eval results)
 
 **Continuous Adaptation**
-- নতুন model/library এলে core concepts ধরে রাখো—data flow, state, evals, cost/latency, security
-- 0 থেকে শুরু করতে হবে না; শুধু নতুন tool-কে পুরোনো concept-এর সাথে map করো
+- When new models/libraries appear, hold on to the core concepts — data flow, state, evals, cost/latency, security
+- Never restart from zero; map each new tool onto existing concepts
 
 ---
 
-## 3. Advanced Specialization (Stage 5-এর পরে)
+## 3. Advanced Specialization (after Stage 5)
 
-সবগুলো একসাথে শেখার প্রয়োজন নেই।
+No need to learn all of these at once.
 
 **Advanced LLM Engineering**
 
@@ -420,13 +420,13 @@ Skill শেখার পাশাপাশি market-এ visible থাকল�
 | Quantization methods | [Maarten Grootendorst: Visual Guide to Quantization](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-quantization) |
 | Kubernetes | [Kubernetes Basics tutorial](https://kubernetes.io/docs/tutorials/kubernetes-basics/) |
 
-CUDA/C++/distributed training হলো specialized advanced topics—শুরুতে বাধ্যতামূলক নয়।
+CUDA/C++/distributed training are specialized advanced topics — not required at the start.
 
 ---
 
 ## 4. Language and Tool Priority
 
-| Language / Tool | কেন লাগবে | Priority | কখন |
+| Language / Tool | Why | Priority | When |
 |---|---|---|---|
 | Python | AI/ML/LLM ecosystem | Essential | Stage 1 |
 | uv | Environment/package management | Essential | Stage 1 |
@@ -448,13 +448,13 @@ CUDA/C++/distributed training হলো specialized advanced topics—শুর�
 | CUDA | GPU optimization | Advanced | Specialization |
 | C++ | Some low-level infrastructure work | Optional/advanced | Specialization |
 
-এখন C++, Rust, CUDA বা TensorFlow দিয়ে শুরু করার প্রয়োজন নেই। Python + LLM APIs দিয়ে শুরু করো, পরে PyTorch।
+No need to start with C++, Rust, CUDA or TensorFlow. Start with Python + LLM APIs, then PyTorch.
 
 ---
 
 ## 5. Estimated Timeline
 
-Part-time study (দিনে 2–3 ঘণ্টা) ধরে আনুমানিক সময়:
+Approximate, assuming part-time study (2–3 hours/day):
 
 | Stage | Weeks | Duration | Outcome |
 |---|---|---:|---|
@@ -465,28 +465,28 @@ Part-time study (দিনে 2–3 ঘণ্টা) ধরে আনুমা�
 | 5. Transformers, Fine-Tuning & Serving | 23–32 | 10 weeks | LLM Engineer depth + Capstone |
 | 6. Career Execution | Week 9+ | Continuous | Visibility, interviews, offers |
 
-প্রায় **12 সপ্তাহে job-ready** এবং **~8 মাসে (32 weeks) solid LLM Engineer foundation**-এর লক্ষ্য রাখো। কোনো stage-এ বেশি সময় লাগলে সমস্যা নেই—timeline guide, deadline না। Advanced research বা infrastructure specialization-এ আরও সময় লাগবে। শুধু course শেষ করলেই হবে না—নিজের project, debugging, evaluation এবং deployment experience দরকার।
+Target: **job-ready in ~12 weeks** and a **solid LLM Engineer foundation in ~8 months (32 weeks)**. Taking longer on a stage is fine — the timeline is a guide, not a deadline. Research or infrastructure specialization takes longer. Finishing courses is not enough — real projects, debugging, evaluation and deployment experience are what count.
 
 ---
 
 ## 6. Portfolio Projects
 
-GitHub-এ project publish করার সময় README, architecture diagram, setup guide, test/eval results ও 60–90 second demo video যোগ করবে।
+Every project published on GitHub includes a README, architecture diagram, setup guide, test/eval results and a 60–90 second demo video.
 
 **Core (must-have)**
 
-| # | Project | Stage | যা দেখাবে |
+| # | Project | Stage | Demonstrates |
 |---|---|---|---|
-| 0 | Clean FastAPI service + data summary script | 1 | Production Python habit |
+| 0 | Clean FastAPI service + data summary script | 1 | Production Python habits |
 | 1 | Production RAG + Tool-Using Agent | 2 | Chunking, embeddings, vector DB, hybrid search, reranking, citations, tools, HITL |
 | 2 | Benchmarked & Optimized AI Service | 3 | Golden set, before/after accuracy/latency/cost, tracing, guardrails |
-| 3 | ML/DL Model + Pipeline | 4 | Data cleaning, training, evaluation, checkpoint, prediction API |
-| 4 | **AI Business Growth Advisor (Capstone)** | 5 | পুরো stack একসাথে |
+| 3 | ML/DL Model + Pipeline | 4 | Data cleaning, training, evaluation, checkpoints, prediction API |
+| 4 | **AI Business Growth Advisor (Capstone)** | 5 | The full stack together |
 
-**Optional (depth দেখানোর জন্য)**
-- **Transformer NLP App:** pretrained transformer, tokenizer, text classification।
-- **Fine-tuned LLM:** permitted dataset, baseline, LoRA/QLoRA, comparison and compute notes।
-- **Self-hosted LLM Service:** vLLM/Ollama, FastAPI, Docker, auth, rate limits, latency/throughput report।
+**Optional (to show depth)**
+- **Transformer NLP App:** pretrained transformer, tokenizer, text classification.
+- **Fine-tuned LLM:** permitted dataset, baseline, LoRA/QLoRA, comparison and compute notes.
+- **Self-hosted LLM Service:** vLLM/Ollama, FastAPI, Docker, auth, rate limits, latency/throughput report.
 
 Capstone architecture:
 
@@ -510,13 +510,13 @@ Business Website + Public Business Data
        Agency Implementation
 ```
 
-Capstone deliverables: architecture diagram, eval results, live walkthrough।
+Capstone deliverables: architecture diagram, eval results, live walkthrough.
 
 ---
 
-## 7. Weekly Routine & Execution Rule (No Burnout, No Shortcut)
+## 7. Weekly Routine & Execution Rules (No Burnout, No Shortcuts)
 
-**Daily pace:** দিনে 2–3 ঘণ্টা focused কাজ:
+**Daily pace:** 2–3 hours of focused work:
 
 ```text
 45 min  — Theory / docs
@@ -525,15 +525,15 @@ Capstone deliverables: architecture diagram, eval results, live walkthrough।
 15 min  — Notes and revision
 ```
 
-প্রতি সপ্তাহে:
-- অন্তত একটি coding exercise
-- Project-এ একটি measurable improvement
-- GitHub-এ meaningful commits
+Every week:
+- At least one coding exercise
+- One measurable improvement to a project
+- Meaningful GitHub commits
 - Short learning notes
-- আগের topic থেকে self-test
-- (Stage 2-এর পর) কয়েকটি targeted application/outreach
+- A self-test on earlier topics
+- (After Stage 2) a few targeted applications/outreach messages
 
-**Golden rule:** কখনো শুধু video দেখে tutorial-এ আটকে থাকবে না। প্রতিটি topic-এর পর নিজের হাতে code লিখবে, break করবে, debug করবে, আর নিজের ভাষায় explain করতে পারছো কিনা check করবে। Math শেখার সময় code দিয়ে concept verify করবে।
+**Golden rule:** Never get stuck just watching tutorial videos. After every topic: write the code by hand, break it, debug it, and check whether I can explain it in my own words. When learning math, verify concepts in code.
 
 ---
 
@@ -544,27 +544,27 @@ Capstone deliverables: architecture diagram, eval results, live walkthrough।
 - `uv`, Pydantic, FastAPI, Git/Docker basics
 - SQL/PostgreSQL, NumPy/Pandas basics
 - Mini-project: FastAPI service + data summary script
-- LLM API দিয়ে প্রথম streaming + structured output call
+- First streaming + structured-output call with an LLM API
 
 **Month 2 (Weeks 5–8)**
 - Tool calling, retries/fallbacks, MCP
-- LangGraph/PydanticAI দিয়ে stateful agent + HITL
+- Stateful agent + HITL with LangGraph/PydanticAI
 - Production RAG: chunking, embeddings, Qdrant/pgvector, hybrid search, reranking, citations
-- Portfolio Project 1 build শুরু
+- Start building Portfolio Project 1
 
 **Month 3 (Weeks 9–12)**
-- Project 1 finish + demo video, GitHub README
+- Finish Project 1 + demo video, GitHub README
 - Golden test set, promptfoo/Ragas evals, Langfuse tracing
 - Model routing, caching, prompt injection defense, PII guardrails
 - Portfolio Project 2: before/after benchmark report
-- Job outreach শুরু (Wellfound, YC, LinkedIn/X)
-- AI Business Growth Advisor-এ একটি working AI feature
+- Start job outreach (Wellfound, YC, LinkedIn/X)
+- One working AI feature in AI Business Growth Advisor
 
-এরপর Stage 4 (Math, ML, Deep Learning) ও Stage 5 (Transformers, fine-tuning, serving)-এ যাবে।
+Then move on to Stage 4 (math, ML, deep learning) and Stage 5 (transformers, fine-tuning, serving).
 
 ---
 
-## 9. তোমার জন্য Final Career Path
+## 9. Career Path
 
 ```text
 Existing JavaScript / React / Node.js
@@ -588,7 +588,7 @@ Existing JavaScript / React / Node.js
      Advanced LLM Specialization
 ```
 
-তোমার existing development experience বড় advantage। Web/backend fundamentals আবার শুরু করার দরকার নেই; Python, LLM engineering এবং AI/ML fundamentals-এ বেশি সময় দাও।
+Existing development experience is a big advantage. There is no need to relearn web/backend fundamentals; the time goes into Python, LLM engineering and AI/ML fundamentals.
 
 ---
 
@@ -607,7 +607,7 @@ Existing JavaScript / React / Node.js
 10. Docker — https://docs.docker.com/get-started/
 
 **Stage 2 — LLM Apps, Agents & RAG**
-11. Anthropic docs — https://docs.anthropic.com/
+11. Claude docs — https://docs.claude.com/
 12. OpenAI API docs — https://platform.openai.com/docs
 13. Instructor — https://python.useinstructor.com/
 14. Model Context Protocol — https://modelcontextprotocol.io/
@@ -649,4 +649,4 @@ Existing JavaScript / React / Node.js
 42. Wellfound — https://wellfound.com/jobs
 43. YC Work at a Startup — https://www.workatastartup.com/
 
-**Resource note:** Course/documentation access is generally free. Hosted APIs, cloud GPUs, some datasets and deployment services may have usage charges or limits. Commercial use-এর আগে model license ও dataset permissions যাচাই করবে।
+**Resource note:** Course/documentation access is generally free. Hosted APIs, cloud GPUs, some datasets and deployment services may have usage charges or limits. Always check model licenses and dataset permissions before commercial use.

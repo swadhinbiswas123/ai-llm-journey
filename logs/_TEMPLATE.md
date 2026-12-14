@@ -2,17 +2,17 @@
 
 - **Hours:** 
 - **Issues worked on:** #
-- **শিখেছি:**
+- **What I learned:**
   - 
-- **বানিয়েছি (commit/repo link):**
+- **What I built (commit/repo links):**
   - 
-- **কী ভেঙেছিল / কীভাবে debug করেছি:**
+- **What broke & how I debugged it:**
   - 
-- **Self-test — নিজের ভাষায় explain করতে পারি?**
+- **Self-test — can I explain it in my own words?**
   - [ ] Topic 1:
   - [ ] Topic 2:
-- **Job/outreach (Stage 2-এর পর):** applications: 0 · outreach messages: 0 · replies: 0
-- **আগামী সপ্তাহের ৩টা লক্ষ্য:**
+- **Job search (after Stage 2):** applications: 0 · outreach messages: 0 · replies: 0
+- **Top 3 goals for next week:**
   1. 
   2. 
   3. 
